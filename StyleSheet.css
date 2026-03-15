@@ -1,0 +1,197 @@
+﻿*{
+ box-sizing: border-box;
+}
+.wraper {
+    width: 1778px;
+    margin: auto;
+    border: 4px solid Red;
+    background-color: #ffffff;
+  
+}
+
+.shikma {
+    font-weight: bold;
+    font-size: 34px;
+    padding-left:10px;
+}
+
+.header {
+    display: flex ;
+    justify-content: space-between; /* דוחף את הלוגו לשמאל ואת השאר לימין */
+    align-items: center; /* מיישר את כולם לאותו גובה */
+    border-bottom: 1px solid black;
+}
+
+
+.links {
+    display: flex;
+    /* "דוחף" את הקישורים ימינה */
+    margin-right: 20px; /* מרחק בין הקישורים לכפתור Enroll Now */
+}
+.alink {
+    text-decoration: none;
+    color: #7d7d7d;
+    font-family: "Space Grotesk", sans-serif;
+    font-size:21px;
+}
+.logo {
+    display:flex;
+    width: 100px ;
+  
+}
+.imagelogo {
+    width: 100px;
+}
+.EnrollNow {
+    margin-right: 65px;
+    background-color: #141414;
+    text-decoration: none;
+    color: white;
+    padding: 8px 32px;
+    border-radius: 30px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.image {
+    width: 1121px;
+    padding: 37px 59px ;
+    border-right: 1px solid black;
+    border-bottom:1px solid black;
+    padding-bottom:60px;
+    
+}
+.link{
+    margin: 0 75px 0 0;
+}
+.imagekids {
+    border-radius: 20px;
+}
+.main{
+    display:flex;
+}
+.down {
+    display:flex;
+    border-bottom:1px solid black; 
+}
+
+.number350 {
+    width: 50%;
+    padding: 60px 40px;
+    font-family: "Space Grotesk", sans-serif;
+    text-align: center;
+    
+    
+}
+.text350 {
+    font-weight: bold;
+    font-size: 37px;
+}
+.textsubtaitls {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 21px;
+    
+
+}
+.number17 {
+    width: 50%;
+    font-family: "Space Grotesk", sans-serif;
+    
+    text-align: center;
+   border-left:1px solid black;
+    padding: 60px 40px;
+}
+.text17 {
+   font-weight:bold;
+    font-size: 37px;
+}
+.textscool {
+    font-family: "Space Grotesk", sans-serif;
+    
+}
+
+.number250k {
+    width: 50%;
+    font-family: "Space Grotesk", sans-serif;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.text250 {
+    font-weight: bold;
+    font-size: 37px;
+}
+
+.textstudents {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.up {
+    font-size: 85px;
+    font-family: "Montserrat", sans-serif;
+    border-bottom: 1px solid black;
+    padding:60px;
+   
+   
+}
+.left {
+    display: flex;
+   
+}
+.lemata {
+    display: flex;
+   
+   
+}
+
+
+
+.SchoolLocation {
+    background-color: #141414;
+   
+    width: 303px;
+    padding: 37px 36px 37px 36px;
+    border-radius: 33px;
+    margin-left: 66px;
+    text-align: center;
+}
+.linkSchoolLocation {
+    text-decoration: none;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size:22px;
+    padding:0;
+}
+.Rightimg{
+    border-radius:30px;
+
+}
+.textgibrish {
+    max-width:690px;
+    margin-left:40px;
+    border-right:1px solid black;
+    padding-right:90PX;
+    padding-top:52px;
+    
+    
+
+}
+.textscool {
+    
+    font-family:"Space Grotesk", sans-serif;
+    font-size: 21px;
+}
+.rightdown2{
+    display:flex;
+}
+.Rightimg {
+    padding: 60px 20px 60px 60px;
+}
+.minkids {
+    border-radius: 50px;
+}
+.char {
+    padding-left: 25px;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+}
